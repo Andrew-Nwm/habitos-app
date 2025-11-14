@@ -1,0 +1,177 @@
+<div class="min-h-screen">
+    <!-- Header -->
+    <header
+        class="border-b border-border bg-background/95 backdrop-blur supports-backdrop-filter:bg-background/60 sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center">
+                    <lucide-icon [img]="Target" class="w-5 h-5 text-primary-foreground"></lucide-icon>
+                </div>
+                <span class="font-bold text-xl">HábitosApp</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-6">
+                <a href="#caracteristicas"
+                    class="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+                    Características
+                </a>
+                <a href="#beneficios"
+                    class="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
+                    Beneficios
+                </a>
+                <a routerLink="/habits-page"
+                    class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2">
+                    Comenzar ahora
+                </a>
+            </nav>
+            <a routerLink="/habits-page"
+                class="md:hidden inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2">
+                Comenzar
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="container mx-auto px-4 py-20 md:py-32">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 text-balance">
+                Construye hábitos que <span class="text-primary">transformen tu vida</span>
+            </h1>
+            <p class="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto text-pretty leading-relaxed">
+                La plataforma definitiva para crear, seguir y mantener hábitos positivos. Alcanza tus metas un día a la
+                vez.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a routerLink="/habits-page"
+                    class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-base font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-primary text-primary-foreground hover:bg-primary/90 h-11 px-8">
+                    Comenzar gratis
+                    <lucide-icon [img]="Zap" class="ml-2 w-4 h-4"></lucide-icon>
+                </a>
+                <a href="#caracteristicas"
+                    class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-base font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-transparent hover:bg-accent hover:text-accent-foreground h-11 px-8">
+                    Ver características
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="caracteristicas" class="bg-muted/50 py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 text-balance">Todo lo que necesitas para tener éxito
+                </h2>
+                <p class="text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
+                    Herramientas poderosas diseñadas para ayudarte a mantener el rumbo
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-card p-8 rounded-xl border border-border">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <lucide-icon [img]="CircleCheck" class="w-6 h-6 text-primary"></lucide-icon>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Seguimiento diario</h3>
+                    <p class="text-muted-foreground leading-relaxed">
+                        Marca tus hábitos completados cada día y mantén tu racha activa
+                    </p>
+                </div>
+
+                <div class="bg-card p-8 rounded-xl border border-border">
+                    <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4">
+                        <lucide-icon [img]="TrendingUp" class="w-6 h-6 text-accent"></lucide-icon>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Visualiza tu progreso</h3>
+                    <p class="text-muted-foreground leading-relaxed">
+                        Observa tu evolución con estadísticas claras y motivadoras
+                    </p>
+                </div>
+
+                <div class="bg-card p-8 rounded-xl border border-border">
+                    <div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-4">
+                        <lucide-icon [img]="Target" class="w-6 h-6 text-primary"></lucide-icon>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Metas personalizadas</h3>
+                    <p class="text-muted-foreground leading-relaxed">
+                        Crea hábitos adaptados a tus objetivos y estilo de vida
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="beneficios" class="py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-5xl font-bold mb-6 text-balance">Transforma tu rutina en resultados
+                    </h2>
+                    <p class="text-lg text-muted-foreground mb-8 leading-relaxed">
+                        Los hábitos consistentes son la clave del éxito. Nuestra plataforma te ayuda a construir la
+                        disciplina
+                        que necesitas para alcanzar tus metas.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <lucide-icon [img]="CircleCheck" class="w-6 h-6 text-primary shrink-0 mt-0.5">
+                            </lucide-icon>
+                            <span class="text-foreground">Interfaz simple e intuitiva</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <lucide-icon [img]="CircleCheck" class="w-6 h-6 text-primary shrink-0 mt-0.5">
+                            </lucide-icon>
+                            <span class="text-foreground">Seguimiento de rachas para mantenerte motivado</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <lucide-icon [img]="CircleCheck" class="w-6 h-6 text-primary shrink-0 mt-0.5">
+                            </lucide-icon>
+                            <span class="text-foreground">Totalmente gratis y sin anuncios</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-linear-to-br from-primary/20 to-accent/20 rounded-2xl p-8 md:p-12 border border-border">
+                    <div class="bg-card rounded-xl p-6 shadow-lg">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-sm font-medium text-muted-foreground">Tu progreso</span>
+                            <span class="text-2xl font-bold text-primary">85%</span>
+                        </div>
+                        <div class="h-3 bg-muted rounded-full overflow-hidden mb-6">
+                            <div class="h-full bg-primary rounded-full w-[85%]"></div>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-foreground">Ejercicio matutino</span>
+                                <span class="text-primary font-medium">21 días 🔥</span>
+                            </div>
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-foreground">Leer 30 minutos</span>
+                                <span class="text-primary font-medium">14 días 🔥</span>
+                            </div>
+                            <div class="flex items-center justify-between text-sm">
+                                <span class="text-foreground">Meditar</span>
+                                <span class="text-primary font-medium">7 días 🔥</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="bg-primary py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6 text-primary-foreground text-balance">
+                Comienza tu transformación hoy
+            </h2>
+            <p class="text-lg text-primary-foreground/90 mb-8 max-w-2xl mx-auto text-pretty">
+                Únete a miles de personas que ya están construyendo mejores hábitos
+            </p>
+            <a routerLink="/habits-page"
+                class="inline-flex items-center justify-center whitespace-nowrap rounded-md text-base font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-secondary text-secondary-foreground hover:bg-secondary/80 h-11 px-8">
+                Ir a mis hábitos
+                <lucide-icon [img]="Zap" class="ml-2 w-4 h-4"></lucide-icon>
+            </a>
+        </div>
+    </section>
+</div>
